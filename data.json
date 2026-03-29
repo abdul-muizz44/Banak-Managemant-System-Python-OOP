@@ -1,0 +1,26 @@
+[
+    {
+        "name": "LALALA",
+        "age": 33,
+        "email": "abc@gmail.com",
+        "pin": "2222",
+        "accountNumber": "1111",
+        "balance": 7000
+    },
+    {
+        "name": "Abdul",
+        "age": 22,
+        "email": "aaa@gmail.com",
+        "pin": "1234",
+        "accountNumber": "#qp270m",
+        "balance": 0
+    },
+    {
+        "name": "",
+        "age": 18,
+        "email": "",
+        "pin": "",
+        "accountNumber": "$C3Y9R3",
+        "balance": 0
+    }
+]
